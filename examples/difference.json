@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "control_account": "settlement",
+  "postings": [
+    {"entry_id":"p01","journal_id":"j01","account":"settlement","reference":"batch-001","currency":"INR","amount_minor":10000},
+    {"entry_id":"p02","journal_id":"j01","account":"receivables","currency":"INR","amount_minor":-10000},
+    {"entry_id":"p03","journal_id":"j02","account":"settlement","reference":"batch-001","currency":"INR","amount_minor":-250},
+    {"entry_id":"p04","journal_id":"j02","account":"fees","currency":"INR","amount_minor":250}
+  ],
+  "statement": [
+    {"entry_id":"s01","reference":"batch-001","currency":"INR","amount_minor":9650}
+  ]
+}
