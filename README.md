@@ -1,5 +1,7 @@
 # LedgerProof
 
+[![Tests](https://github.com/akzarma/ledgerproof/actions/workflows/test.yml/badge.svg)](https://github.com/akzarma/ledgerproof/actions/workflows/test.yml) [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **Reconcile a settlement account against a statement, and check that its journals balance.** LedgerProof is a small Python library and command-line tool for offline financial reconciliation. It compares normalized, user-supplied exports by reference and currency. No credentials, service, network calls or runtime dependencies are required.
 
 A payout batch posts 10,000 minor units and a fee of 250. The settlement statement should show 9,750. If the statement instead says 9,650, the journal can still balance perfectly. LedgerProof identifies the **100-minor-unit difference** and the affected reference. All examples here are fictional.
@@ -90,3 +92,15 @@ python -m unittest discover -s tests -v
 ```
 
 Contributions with synthetic fixtures are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and the [MIT licence](LICENSE).
+
+## Related projects
+
+Complementary, independent tools for financial engineering and security-control reviews:
+
+- [PolicyProof](https://github.com/akzarma/policyproof) — review of change approval and separation-of-duties evidence.
+- [VendorBoundary](https://github.com/akzarma/vendorboundary) — vendor inventory and attestation review.
+- [PrivacyScope](https://github.com/akzarma/privacyscope) — schema-based data minimisation and retention.
+- [RecoveryProof](https://github.com/akzarma/recoveryproof) — synthetic restore exercise evidence and recovery objectives.
+- [IncidentEvidence](https://github.com/akzarma/incidentevidence) — incident claim, source and review tracking.
+
+Each tool is independently installable. These are early open-source releases with synthetic examples, not audited production security products.
